@@ -1,6 +1,6 @@
 # Insurance Charges Neural Network
 
-Built and trained neural network–based regression model using Keras to predict insurance cost based on each patients characters. From the results smoker patients tend to pay high cost of insurance charge.
+This project develops a neural network–based regression model with MSE loss metric MAE to predict individual medical insurance charges using the Medical Cost Personal Dataset, which includes demographic and health-related features such as age, BMI, smoking status, and region . Cleaned and prepared the dataset for the model development. The validation dataset monitored with 100 epoch with batch size =16. The best model was achieved at Epoch 96/100 31911356.00000, loss: 20934524.0000 - mae: 2749.9292 - val_loss: 31911356.0000 - val_mae: 3212.5005 - lr: 2.5000e-04. Visualized the comparision of validation and training set, MAE and MSE loss.The results show that the validation set outperforms the test set numerically, which could suggest slight overfitting. However, the loss curves indicate that both training and validation losses(MSE()) decrease in parallel, with no significant divergence. This pattern suggests stable learning and good generalization rather than severe overfitting.
 
 ## Dataset
 
